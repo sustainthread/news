@@ -1,6 +1,578 @@
 {
-  "timestamp": "2026-12-18T12:27:07.804217",
+  "timestamp": "2026-12-19T11:49:34.215737",
   "data": [
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Andrew Benson - F1 Correspondent",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "description": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "url": "https://www.bbc.com/sport/formula1/articles/cxlyll4y5q9vo",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/e6ec6baef45e493539751cebc9873d9a889d7fc8ac0a8eb0f73bfb16a5cc8478/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fd35336d5bbebfafaab596d878f2851ad.jpg",
+      "publishedAt": "2026-12-18T10:23:30Z",
+      "content": "Ferrari have fired Matteo Togninalli from his position as head of track engineering.\r\nThe 49-year-old was removed by chief executive officer Benedetto Vigna following a week of conversations with sen\u2026 [+2355 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Alex Howell and Umir Irfan - Arsenal reporter and Football tactics correspondent",
+      "title": "Why has Arteta shifted to a more free style of play?",
+      "description": "[Getty Images] Arsenal signing Newcastle United midfielder Bruno Guimaraes in the summer was done with a view to progressing the ball up the pitch quickly and breaking defensive lines, but there are questions around whether his physical attributes put too muc\u2026",
+      "url": "https://www.bbc.com/sport/football/articles/c5n4ee1g99deo",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/a35779896de2a6c6a86f9671d6dff3800e792ca51be78c9c3afdd51fa929ba7b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F516c3016ff0195118e4784eabece010d.jpg",
+      "publishedAt": "2026-12-18T10:13:11Z",
+      "content": "Arsenal signing Newcastle United midfielder Bruno Guimaraes in the summer was done with a view to progressing the ball up the pitch quickly and breaking defensive lines, but there are questions aroun\u2026 [+2031 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Matthew Reed BBC Sport Scotland",
+      "title": "Why this is shaping up to be Premiership season like no other",
+      "description": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+      "url": "https://www.bbc.com/sport/football/articles/crvg26n3p871o",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2d5d4367230332fb7b99bbd4e8d80acbad80c14ac4c4ada4e88698f8309ac73d/lightyear_networkapi/resizefill_w816_h1224%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fefa6c08f3286ead4e4dbb75b01ac817d.png",
+      "publishedAt": "2026-12-18T10:04:56Z",
+      "content": "The Scottish Premiership is always full of twists, turns, daring comebacks and calamitous capitulations.\r\nBut this season more than ever feels like not even the greatest storytellers of our time woul\u2026 [+5843 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "The Associated Press",
+      "title": "Seattle U Redhawks and the Washington State Cougars play in Seattle, Washington",
+      "description": "Washington State Cougars (5-8) vs. Seattle U Redhawks (9-3)Seattle; Saturday, 7:30 p.",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/seattle-u-redhawks-washington-state-092324578.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+      "publishedAt": "2026-12-18T09:23:24Z",
+      "content": "Washington State Cougars (5-8) vs. Seattle U Redhawks (9-3)\r\nSeattle; Saturday, 7:30 p.m. EST\r\nBOTTOM LINE: Washington State and Seattle U play at Climate Pledge Arena in Seattle, Washington.\r\nThe Re\u2026 [+1329 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Jonathan Bradley",
+      "title": "Has Ulster's season turned the corner?",
+      "description": "After winning back-to-back games for the first time this season, can Ulster continue the momentum through a busy festive season?",
+      "url": "https://www.bbc.com/sport/rugby-union/articles/cr9300k780zlo",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/8bb94e613dcad5ca4e3e295cbb12d952d18e8795d03192e296a42b61d79e35ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F8dad2c2e6e3df8f6aaffd8109eac442e.jpg",
+      "publishedAt": "2026-12-18T08:09:11Z",
+      "content": "When there are already Christmas lights illuminating the streets by the time of your first back-to-back wins of the season, it is safe to say the campaign has not started as planned.\r\nAfter 2025-26 e\u2026 [+4424 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "BBC",
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "description": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
+      "url": "https://www.bbc.com/sport/football/articles/c8vg22q2z269o",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/ccf02dc36e34ce7e9b561178d19ded5f415392fba7e2c4b564abde8abf07ee6b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fc799fbfb60b492bde1f554bdee10c34c.png",
+      "publishedAt": "2026-12-18T07:11:26Z",
+      "content": "After a midweek of Carabao Cup and Conference League action, the Premier League returns this weekend.\r\nLiverpool host Tottenham in the pick of Saturday's games (17:30 GMT), before league leaders Arse\u2026 [+2088 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "\u56db\u5b63\u5de1\u79ae\u5168\u9762\u5347\u7d1a\uff01hololive production\u300cTravel Diary \u65c5\u884c\u65e5\u8a18\u5c55\u300d12\u6708\u53f0\u5317\u767b\u5834",
+      "description": "\u559c\u611b hololive \u7684\u7c89\u7d72\u6e96\u5099\u597d\u5b8c\u6210\u56db\u5b63\u6536\u85cf\u4e86\u55ce\uff1f \u5716\u8aaa\uff1a\u56db\u5b63\u5de1\u79ae\u5168\u9762\u5347\u7d1a\uff01hololive produc [...]",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bbf064b9-9b23-4b93-93fe-b67ae2025a50",
+      "urlToImage": null,
+      "publishedAt": "2026-12-18T06:54:49Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Kshitiz Kumar Singh",
+      "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337",
+      "description": "MMA witnessed its fair share of surprises in 2026, but Khamzat Chimaev\u2019s first professional defeat was arguably one of the biggest. Sean Strickland pulled off a major upset at UFC 328, edging out Chimaev via split decision to reclaim the middleweight champion\u2026",
+      "url": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-rejects-backup-fighter-062709387.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/0d5cc985beb9662f03e194766d248f1976437a74e1569b31b5e0ea379b5e321c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flast_word_on_sports_293%2F1660e29c122e94ab44099c08023613f7.jpg",
+      "publishedAt": "2026-12-18T06:27:09Z",
+      "content": "MMA witnessed its fair share of surprises in 2026, but Khamzat Chimaev's first professional defeat was arguably one of the biggest. Sean Strickland pulled off a major upset at UFC 328, edging out Chi\u2026 [+2740 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Kshitiz Kumar Singh",
+      "title": "Ilia Topuria Reveals Terrifying UFC Freedom 250 Experience After Fighting Blind and Unable to Breathe",
+      "description": "Ilia Topuria\u2019s defeat to Justin Gaethje at UFC Freedom 250 left him with more serious injuries than initially expected. The former lightweight champion suffered two broken orbital bones, a shattered nasal septum, and a broken foot during their June 14 encount\u2026",
+      "url": "https://sports.yahoo.com/mma/articles/ilia-topuria-reveals-terrifying-ufc-053222962.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d5b5fc8f91dfce6743b8e3a0fab161569783d59060ec65c4bd942a5fb0880545/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flast_word_on_sports_293%2F527f6e3536740e884c5dbeef2d610be0.jpg",
+      "publishedAt": "2026-12-18T05:32:22Z",
+      "content": "Ilia Topuria's defeat to Justin Gaethje at UFC Freedom 250 left him with more serious injuries than initially expected. The former lightweight champion suffered two broken orbital bones, a shattered \u2026 [+3352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "2026\u300cTCSA\u53f0\u7063\u4f01\u696d\u6c38\u7e8c\u734e\u300d\u51fa\u7210\u3000\u661f\u5b87\u822a\u7a7a\u596a\u96d9\u6599\u5927\u734e\uff01\u6c38\u7e8c\u767c\u5c55\u7372\u80af\u5b9a",
+      "description": "2026\u5e74\u7b2c\u5341\u4e5d\u5c46\u300cTCSA\u53f0\u7063\u4f01\u696d\u6c38\u7e8c\u734e\u300d\u65e5\u524d\u516c\u5e03\u5f97\u734e\u540d\u55ae\uff0c\u661f\u5b87\u822a\u7a7a\u9996\u5ea6\u69ae\u7372\u300c\u6c38\u7e8c\u5831\u544a\u66f8\u767d\u91d1\u734e\u300d\uff0c\u540c\u6642\u4e5f\u9023\u7e8c\u7b2c\u4e8c\u5e74\u7372\u5f97\u300cESG\u4ea4\u901a\u904b\u8f38\u6c38\u7e8c\u734e\u300d\u91d1\u734e\uff0c\u986f\u793a\u5176\u5728\u6c38\u7e8c\u8cc7\u8a0a\u63ed\u9732\u3001\u4f01\u696d\u6cbb\u7406\u8207\u822a\u7a7a\u904b\u8f38\u6c38\u7e8c\u767c\u5c55\u4e0a\u7684\u6301\u7e8c\u6295\u5165\uff0c\u7372\u5f97\u5916\u754c\u80af\u5b9a\u3002",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de68b210-4c6e-4e95-b646-0ae429abddf0",
+      "urlToImage": null,
+      "publishedAt": "2026-12-18T02:59:00Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "\u5c07\u6c38\u7e8c\u89c0\u5ff5\u878d\u5165\u6587\u5275\u7522\u696d \u5357\u5e02\u8f14\u5c0e\u54c1\u724c\u5275\u9020\u5730\u65b9\u65b0\u751f\u547d",
+      "description": "\u5c07\u8fb2\u696d\u5ee2\u68c4\u7269\u8f49\u5316\u70ba\u6587\u5275\u7d20\u6750\u3001\u6e1b\u5c11\u7522\u54c1\u904e\u5ea6\u5305\u88dd\uff0c\u81fa\u5357\u5e02\u6587\u5316\u5c40\u8f14\u5c0e\u54c1\u724c\uff0c\u878d\u5165\u6c38\u7e8c\u6982\u5ff5\uff0c\u8b93\u54c1\u724c\u7684\u6838\u5fc3\u50f9\u503c\u66f4\u7b26\u5408\u5168\u7403\u6e1b\u78b3\u7684\u8da8\u52e2\u3002\u81fa\u5357\u5e02\u6587\u5316\u5c40115\u5e74\u5ea6\u6587\u5275PLUS\u5e73\u53f0\u904b\u4f5c\u8f14\u5c0e\u8a08\u756b\uff0c\u4eca\u5e74\u7279\u5225\u6df1\u5316ESG\u7cbe\u795e\uff0c\u5c0e\u5165\u4f4e\u78b3\u751f\u6d3b\u8207\u5faa\u74b0\u7d93\u6fdf\u601d\u7dad\uff0c\u5728\u4eca\u5e74\u7684\u8f14\u5c0e\u54c1\u724c\u4e2d\uff0c\u300c\u95dc\u5edf\u9752/\u4e00\u6735\u82b1\u6587\u5275\u5de5\u4f5c\u5ba4\u300d\uff0c\u4ee5\u66f4\u7cbe\u6e96\u3001\u66f4\u5177\u7af6\u722d\u529b\u7684\u7b56\u7565\uff0c\u8b93\u54c1\u724c\u7684\u5b9a\u4f4d\u66f4\u52a0\u6e05\u6670\uff0c\u8ca0\u8cac\u4eba\u8a31\u7393\u7dad\u8868\u793a\uff0c\u95dc\u5edf\u9752\u4ee5\u5730\u65b9\u5275\u751f\u70ba\u6838\u5fc3\uff0c\u5c07\u9cf3\u68a8\u8449\u7e96\u7dad\u8f49\u5316\u70ba\u5145\u6eff\u7279\u8272\u7684\u6587\u5275\u7d20\u6750\uff0c\u4e5f\u8ce6\u4e88\u4e86\u8fb2\u696d\u5269\u9918\u8cc7\u6750\u7684\u751f\u547d\u8207\u50f9\u503c\u3002 \u53e6\u5916\u4eca\u5e74\u8f14\u5c0e\u7684\u53e6\u4e00\u500b\u54c1\u724c\u52a0\u5357\u4e00\u4f5c\uff0c\u9664\u4e86\u6210\u529f\u5c07\u81fa\u5357\u5728\u5730\u7684\u512a\u8cea\u6c34\u679c\u8207\u9802\u7d1a\u70d8\u7119\u5de5\u85dd\u6df1\u2026",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2550dc55-f037-4d00-b5bc-b4e3445af328",
+      "urlToImage": null,
+      "publishedAt": "2026-12-18T02:48:22Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "2026\u75ab\u82d7\u5341\u5927\u65b0\u805e\u51fa\u7210\uff01\u5065\u5eb7\u5e63\u3001\u516c\u8cbb\u75ab\u82d7\u65b0\u5236\u53d7\u95dc\u6ce8",
+      "description": "\u3010\u5065\u5eb7\u91ab\u7642\u7db2\uff0f\u8a18\u8005\u9ec3\u5955\u5be7\u5831\u5c0e\u3011\u53f0\u7063\u75ab\u82d7\u63a8\u52d5\u5354\u6703\uff08TIVS\uff09\u4eca\uff0816\uff09\u65e5\u6b63\u5f0f\u516c\u5e03\u300c2026\u5e74\u5ea6\u75ab\u82d7\u5341\u5927\u65b0\u805e\u300d\u7968\u9078\u7d50\u679c\uff0c\u4e26\u8209\u8fa6\u7b2c\u5341\u4e00\u5c46\u300c\u4f01\u696d\u9632\u75ab\u806f\u76df\u66a8\u9632\u75ab\u5c16\u5175\u734e\u300d\u9812\u734e\u5178\u79ae\u3002\u7d9c\u89c0\u4eca\u5e74\u5165\u9078\u8b70\u984c\uff0c\u9664\u4e86\u9ad8\u9f61\u8207\u5b30\u5e7c\u5152\u9632\u8b77\u6301\u7e8c\u53d7\u77da\u76ee\u5916\uff0c\u653f\u5e9c\u591a\u9805\u516c\u8cbb\u75ab\u82d7\u653f\u7b56\u3001\u6578\u4f4d\u6fc0\u52f5\u63aa\u65bd\u300c\u5065\u5eb7\u5e63\u300d\u4e0a\u8def\uff0c\u4ee5\u53ca\u300c\u6210\u4eba\u75ab\u82d7\u63a5\u7a2e\u624b\u518a\u300d\u554f\u4e16\uff0c\u7686\u5c55\u73fe\u53f0\u7063\u9810\u9632\u91ab\u5b78\u6b63\u5f9e\u300c\u88ab\u52d5\u9632\u5835\u300d\u5168\u9762\u9081\u5411\u300c\u5168\u9f61\u4e3b\u52d5\u9632\u8b77\u300d\u3002\u540c\u6642\uff0c\u4eca\u5e74\u4f01\u696d\u53c3\u8207\u5ea6\u4e5f\u518d\u5275\u6b77\u53f2\u65b0\u9ad8\uff0c\u5171\u670951\u5bb6\u4f01\u696d\u71b1\u70c8\u97ff\u61c9\u300134\u5bb6\u69ae\u7372\u300c\u91d1\u734e\u300d\u80af\u5b9a\uff0c\u986f\u793a\u8077\u5834\u9632\u75ab\u5df2\u6210\u70ba\u4f01\u696dESG\u8207\u5065\u5eb7\u6cbb\u7406\u7684\u6838\u5fc3\u6307\u6a19\u3002 \u5065\u5eb7\u5e63\u3001\u6210\u4eba\u75ab\u82d7\u63a5\u7a2e\u624b\u2026",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_72bbe9d8-0d98-4499-8823-ea737f3de18b",
+      "urlToImage": null,
+      "publishedAt": "2026-12-18T01:30:00Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "GREG BEACHAM",
+      "title": "Aaron Donald says his Rams comeback is 'not what I expected.' He's still fighting for sacks and wins",
+      "description": "LOS ANGELES (AP) \u2014 Aaron Donald admits his comeback with the Los Angeles Rams hasn't gone the way he hoped or dreamed.The superstar defensive tackle is enjoying the journey anyway \u2014 and while he continues to pursue quarterbacks, he's also still trying to chas\u2026",
+      "url": "https://sports.yahoo.com/nfl/articles/aaron-donald-says-rams-comeback-010604655.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/ed1523a538a82cac5f9dbdc2fe76974c83ce85e8f8ad860c7c2c9845ece95df4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fd3301fdbabfce35bbed7c81614ffdbb7.jpg",
+      "publishedAt": "2026-12-18T01:06:04Z",
+      "content": "LOS ANGELES (AP) Aaron Donald admits his comeback with the Los Angeles Rams hasn't gone the way he hoped or dreamed.\r\nThe superstar defensive tackle is enjoying the journey anyway and while he contin\u2026 [+3974 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "EDDIE PELLS",
+      "title": "In a rare twist, USADA delivers a doping ban to an NCAA running champion",
+      "description": "A collegiate track champion whose victories this year were sullied by doping allegations received a four-year suspension Thursday after an investigation by the U. Anti-Doping Agency that confirmed he broke rules while also shining a harsh light on the NCAA's \u2026",
+      "url": "https://sports.yahoo.com/college-sports/articles/rare-twist-usada-delivers-doping-001913262.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/716bc3505cabc745938d6c8553c7b1198f0b5aec50f5bdc111f172aabc1320a2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F9a69efbd7ed4f63c8cb053ca6aa2b2a7.jpg",
+      "publishedAt": "2026-12-18T00:19:13Z",
+      "content": "A collegiate track champion whose victories this year were sullied by doping allegations received a four-year suspension Thursday after an investigation by the U.S. Anti-Doping Agency that confirmed \u2026 [+3832 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Jan Wolfe",
+      "title": "Congress overrode Trump's Epstein bill veto. The files could still be delayed.",
+      "description": "By Jan Wolfe WASHINGTON, Dec 17 (Reuters) - Congressional Republicans rebelled against President Donald Trump on Thursday, joining Democrats to override his veto of a bill that seeks to compel the release of more records on Jeffrey Epstein. The late sex offen\u2026",
+      "url": "https://www.yahoo.com/news/politics/articles/explainer-congress-overrode-trump-veto-231045375.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/0fbff0d8b120b03fde62636111f02304bd52133cd242c46c89c3c86cd6f310bd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F624803d1b86829541061883f0741bee1.jpg_up.jpg",
+      "publishedAt": "2026-12-17T23:22:16Z",
+      "content": "By Jan Wolfe\r\nWASHINGTON, Dec 17 (Reuters) - Congressional Republicans rebelled against President Donald Trump on Thursday, joining Democrats to override his veto of a bill that seeks to compel the r\u2026 [+6131 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Dan Devine",
+      "title": "What Kawhi Leonard's knee surgery means for the Raptors and their trade deadline approach",
+      "description": "Toronto had been tied on the rumor mill to some big win-now swings. What now?",
+      "url": "https://sports.yahoo.com/nba/article/what-kawhi-leonards-knee-surgery-means-for-the-raptors-and-their-trade-deadline-approach-224959803.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/0d71d85b3bc903b39cc8db1b993c9f2c782dc8303f3eb20c5b79d6d125722a34/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2Fb4f26d78-db72-4fc7-a86f-881318a65896",
+      "publishedAt": "2026-12-17T22:49:59Z",
+      "content": "Eight days ago, Kawhi Leonard said he was \"ramping up\" toward a return to the floor for the Toronto Raptors after missing nearly two months with a nettlesome and ill-defined left knee injury. Pressed\u2026 [+9635 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "WILL GRAVES",
+      "title": "Steelers WR DK Metcalf knows he plays with passion. How that looks on camera is not his problem",
+      "description": "PITTSBURGH (AP) \u2014 DK Metcalf believes he plays with emotion, intensity and passion. The Pittsburgh Steelers wide receiver hardly thinks that's a negative, no matter who is watching.",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-wr-dk-metcalf-knows-222232273.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d5ac8b36c06fad9cd0509319aa7e51783d991f187c2156291d0babe3b3b379ed/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F900fb51423d8f0902f2a8df9b78f24b5.jpg",
+      "publishedAt": "2026-12-17T22:22:32Z",
+      "content": "PITTSBURGH (AP) DK Metcalf believes he plays with emotion, intensity and passion. The Pittsburgh Steelers wide receiver hardly thinks that's a negative, no matter who is watching.\r\nThree days after c\u2026 [+3777 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Eric Froton",
+      "title": "The College Fantasy Football Viewer's Guide to the CFP Playoff",
+      "description": "College fantasy football players will definitely have their eye on the CFP this weekend.",
+      "url": "https://sports.yahoo.com/fantasy/article/the-college-fantasy-football-viewers-guide-to-the-cfp-playoff-214742072.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/606bd6cc2da12ed7c33b278958f0e5a4845ef3a33493caf50525e226e87edd57/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4bd4a707-65cd-4add-b6bb-ce3052afedac",
+      "publishedAt": "2026-12-17T21:47:42Z",
+      "content": "Here is a quick synopsis of the key college fantasy football contributors on each team that is participating in the CFP Playoff this weekend.\r\nBYU sophomore QB Bear Bachmeier was the eighth highest-s\u2026 [+9548 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Ben Fowlkes",
+      "title": "Did Alex Pereira's brutal KO at UFC 335 prove he's a future heavyweight champ?",
+      "description": "Alex Pereira got a big win at UFC 335, but does that mean he's destined for heavyweight gold? Answers to that and other reader questions.",
+      "url": "https://sports.yahoo.com/mma/article/did-alex-pereiras-brutal-ko-at-ufc-335-prove-hes-a-future-heavyweight-champ-214536339.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2c4ee47852c0b97c8b22dde4dfad2ba1ea23941e7fb92f983fb4d42e9b22b6d8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fdb70baf9-590c-43ca-8caa-f37320f59c7e",
+      "publishedAt": "2026-12-17T21:45:36Z",
+      "content": "Did Alex Pereira prove that he belongs at heavyweight, or did Sergei Pavlovich just prove his own limitations at UFC 335? Plus, what now after Anthony Joshua and Tyson Fury finally got together for a\u2026 [+8348 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Kyle Matthews",
+      "title": "Dodge\u2019s Charger Drag Pak Got Lighter. NHRA\u2019s Scales Decide What That\u2019s Worth",
+      "description": "Photo: NHRA Dodge's Charger Drag Pak shed weight with carbon panels and Racetech seats. In NHRA Factory Stock Showdown, where that weight goes matters more. The post Dodge\u2019s Charger Drag Pak Got Lighter. NHRA\u2019s Scales Decide What That\u2019s Worth appeared first o\u2026",
+      "url": "https://sports.yahoo.com/nhl/articles/dodge-charger-drag-pak-got-210000273.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/1025fcac25df7a9f54212259d8c216b223538a30043c6d9f58a7562a071cd942/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2F8332dfcd08956a1dd6b733e9d0f4a26f.jpg",
+      "publishedAt": "2026-12-17T21:00:00Z",
+      "content": "Dodge closed 2026 with its first NHRA Manufacturers Cup since 2016, and now one of the smaller entries on that scorecard is getting the loudest victory lap. At the PRI Show in Indianapolis, Racetech \u2026 [+6017 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Joel Smyth",
+      "title": "Fantasy Football: Need help for the flex spot in Week 15? Joel Smyth has you covered",
+      "description": "Fantasy football analyst Joel Smyth breaks down some flex options for the first round of the playoffs.",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-need-help-for-the-flex-spot-in-week-15-joel-smyth-has-you-covered-195930120.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6df034a68ee84a674c1cfc69509be5e4d1e852ad31137c74510152984cf429aa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fec97dfb1-9f53-45b3-8a96-50f8b95cf2c8",
+      "publishedAt": "2026-12-17T19:59:30Z",
+      "content": "We're on to Week 15 of the fantasy season! As we look for every advantage this season, the X-factor position is the FLEX. To break it all down, analyst Joel Smyth goes through eight players in the co\u2026 [+5437 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Hayden Winks",
+      "title": "Fantasy Football Rankings: Hayden Winks' WR Blueprint for Week 15",
+      "description": "Fantasy football analyst Hayden Winks lays out the blueprint for the WR position for Week 15.",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-wr-blueprint-for-week-15-193215849.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/92cb83bb8e29d52876cb45f966f146a616f0f89813a6c511594d2e374152019d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F2864dc16-f561-4c13-968c-aefa7249ffdc",
+      "publishedAt": "2026-12-17T19:32:15Z",
+      "content": "The Blueprint is my weekly column and basically everything that I use to build out the most accurate rankings I can. There will be an RB column, this WR column and a combination column on the onesie \u2026 [+22728 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Dr Diana Rangaves",
+      "title": "Could Semaglutide Help Young Children With Obesity? Here\u2019s What To Know",
+      "description": "For parents of children living with obesity, finding an effective treatment can be challenging.",
+      "url": "https://health.yahoo.com/your-body/weight-management/obesity/articles/could-semaglutide-help-young-children-161706932.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/be02238621a22e51b876ab51c45f71c673357a51078c5b50375c7c79ef4ca02d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fblavity_articles_483%2F7fd89292d6361307947c0ea57f0b170f.jpg",
+      "publishedAt": "2026-12-17T19:29:35Z",
+      "content": "For parents of children living with obesity, finding an effective treatment can be challenging. Lifestyle changes, such as improved nutrition and increased physical activity, remain important but may\u2026 [+11994 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "\u4e2d\u83ef\u6c7d\u8eca\u596a\u300c\u6843\u91d1\u4f01\u696d\u734e\u300d\u793e\u6703\u5171\u597d\u9996\u734e",
+      "description": "\u3010\u8a18\u8005\u5353\u7fbd\u699b\u81fa\u5317\u5831\u5c0e\u3011\u6843\u5712\u5e02\u653f\u5e9c\u4e3b\u8fa6\u4e4b\u300c\u7b2c\u4e8c\u5c46\u6843\u91d1\u4f01\u696d\u734e\u300d16\u65e5\u76db\u5927\u8209\u884c\u9812\u734e\u5178\u79ae\uff0c\u4e2d\u83ef\u6c7d\u8eca\u6191\u85c9\u300c\u5f9e\u9ad8\u968e\u627f\u8afe\u5230\u5168\u54e1\u97ff\u61c9\u3001\u7531\u5b89\u5fc3\u8077\u5834\u9081\u5411\u6c38\u7e8c\u57ce\u9109\u300d\u7684\u6df1\u539a ESG \u5be6\u8e10\uff0c\u5f9e\u773e\u591a\u6a19\u7aff\u4f01\u696d\u4e2d\u812b\u7a4e\u800c\u51fa\uff0c\u52c7\u596a\u300c\u793e\u6703...",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_42e913e7-1c34-49b4-bbbd-66bc86e997b6",
+      "urlToImage": null,
+      "publishedAt": "2026-12-17T19:26:59Z",
+      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Jori Epstein",
+      "title": "As Bucs RB Bucky Irving says he's 'not a football player no more,' how can NFL support him and players on similar journeys?",
+      "description": "The Bucs recognized Irving's comments extended beyond physical injuries and a boot-requiring ankle.",
+      "url": "https://sports.yahoo.com/nfl/article/as-bucs-rb-bucky-irving-says-hes-not-a-football-player-no-more-how-can-nfl-support-him-and-players-on-similar-journeys-183636625.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/65437107e27ba8f8916cff1f0fd79c21233d2297127575e85cea74dde1850933/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F95bc6a81-b5a7-490b-a72f-1e005dea06e3",
+      "publishedAt": "2026-12-17T18:36:36Z",
+      "content": "Between his 157-yard, two-touchdown game Nov. 30 and his 118-yard, touchdown game Dec. 6, Tampa Bay Buccaneers running back Bucky Irving addressed the media.\r\nIrving was producing again like the expl\u2026 [+9874 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Grace O'Donnell, Ines Ferr\u00e9, David Hollerith",
+      "title": "The Dow is on track to erase its 2026 losses as chip stocks surge",
+      "description": "US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick\u2019s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5\u2026",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/fc399706cbb38dcf2bd31ef46dc54a0dff0661bc97915b78ee173dc0c8e6741d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F10d0e8ea-54b7-4614-b7ec-b9b02034a780",
+      "publishedAt": "2026-12-17T17:49:08Z",
+      "content": "US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick's Senate hearing, while investors awaited Micron's (MU) earnings.\r\nThe Dow Jones Industrial\u2026 [+13964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "David Shepardson",
+      "title": "Congress passes bill to ban Chinese cars in the U.S. until at least 2042",
+      "description": "By David Shepardson WASHINGTON, Dec 17 (Reuters) - \u00a0The US House overwhelmingly passed legislation on Thursday that would ban Chinese cars until at least 2042 over national \u200csecurity and job concerns, sending the most significant US auto legislation in decade\u2026",
+      "url": "https://finance.yahoo.com/news/us-house-votes-overwhelmingly-approve-172311194.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/0f24cbd1d53e2fb8d2ca6a13a19e9aa2ce284323509a2ff899095c407f890975/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F4dcd7006cb379dd07f15a8d665fa19bc.jpg_up.jpg",
+      "publishedAt": "2026-12-17T17:45:59Z",
+      "content": "By David Shepardson\r\nWASHINGTON, Dec 17 (Reuters) - The US House overwhelmingly passed legislation on Thursday that would ban Chinese cars until at least 2042 over national security and job concerns,\u2026 [+2070 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "BBC",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "description": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "url": "https://www.bbc.com/sport/football/articles/ck9870ey46d1o",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/50dd92fd059bdde217524c4515cc82d78436a570ce6e616c9deb9c94bdb04137/lightyear_networkapi/resizefill_w2133_h354%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F6672a64b2ee1d054f8a98eff647e4650.png",
+      "publishedAt": "2026-12-17T17:35:49Z",
+      "content": "There has been lots of talk about who will be Mauricio Pochettino's first big signing at Manchester United... but could it turn out to be Mr Blobby?\r\nAn enthusiastic but clumsy character who inadvert\u2026 [+15786 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "BBC",
+      "title": "Burton fined for breaches of agent regulations",
+      "description": "Burton Albion are fined \u00a324,000 after admitting to 28 breaches of agent regulations.",
+      "url": "https://www.bbc.com/sport/football/articles/c920xxrkdkl6o",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/469ba5feba0da990fcbf82d4be82a813406a9b5276d889303b5c55e74eba97e3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F45b4df8dc0a382b1afff2d721b2a81c1.jpg",
+      "publishedAt": "2026-12-17T16:51:27Z",
+      "content": "Burton Albion have been fined \u00a324,000 after admitting to 28 breaches of agent regulations relating the club's frenzied transfer business in the summer of 2024.\r\nA total of 47 players moved in and out\u2026 [+2064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Dan Titus",
+      "title": "Fantasy Basketball Rookie Rankings: Who to start, stash and add the rest of December",
+      "description": "Fantasy basketball analyst Dan Titus reveals his most updated rookie rankings for December.",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-rookie-rankings-who-to-start-stash-and-add-the-rest-of-december-192620593.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2031dbbfc5ae938e97d727c061d4afa1e0cb8eb31c44240058d6e26dfe1dce57/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F51cf6818-3b19-42d7-a47d-b5b03fc96f2e",
+      "publishedAt": "2026-12-17T16:50:51Z",
+      "content": "Here's how this rookie class stacks up in points and 9-cat leagues through mid-December.\r\nMy December rookie rankings, with each player's current overall rank in points and 9-cat leagues alongside. F\u2026 [+8779 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Dan Titus",
+      "title": "Fantasy Basketball Rookie Rankings: Who to start, stash and add in December",
+      "description": "Fantasy basketball analyst Dan Titus reveals his most updated rookie rankings for December.",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-rookie-rankings-who-to-start-stash-and-add-in-december-165051978.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2031dbbfc5ae938e97d727c061d4afa1e0cb8eb31c44240058d6e26dfe1dce57/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F51cf6818-3b19-42d7-a47d-b5b03fc96f2e",
+      "publishedAt": "2026-12-17T16:50:51Z",
+      "content": "Here's how this rookie class stacks up in points and 9-cat leagues through mid-December.\r\nMy December rookie rankings, with each player's current overall rank in points and 9-cat leagues alongside. F\u2026 [+8779 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Scott Pianowski",
+      "title": "Week 15 Fantasy Football Sleepers: Rookie WRs among underrated options for managers in need of a playoff boost",
+      "description": "Scott Pianowski examines seven potential hidden gems for Week 15 fantasy playoff lineups.",
+      "url": "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-sleepers-rookie-wrs-among-underrated-options-for-managers-in-need-of-a-playoff-boost-160205685.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/01185853ea693e3881663aa6ae4ce4c489b4edef48a5f8bfa9bded9db342060f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff9124ae9-9e47-454e-b009-cb3813c6b676",
+      "publishedAt": "2026-12-17T16:02:05Z",
+      "content": "The sleeper page had some fun hits last week, with Anthony Richardson Sr., Pat Bryant and Shedeur Sanders all playing well. Let's see what's out there in Week 15, while fully acknowledging that in th\u2026 [+2506 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Victor Okechukwu",
+      "title": "Why Munetaka Murakami Holds the Key to the White Sox DH Spot",
+      "description": "The Chicago White Sox currently have one of the most dynamic young cores in the American League. The team smashed 211 home runs in 2026 (Munetaka Murakami hit 35), the fifth-highest total in Major League Baseball, while scoring 776 runs in their 84-win return\u2026",
+      "url": "https://sports.yahoo.com/mlb/articles/why-munetaka-murakami-holds-key-160004820.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/5752754d4e1a424b1865dee47143df13a05c1dcea33c94d74c82003251e04eb6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flast_word_on_sports_293%2F62b34904eb800b7355d3cd5bb897d53f.jpg",
+      "publishedAt": "2026-12-17T16:00:04Z",
+      "content": "The Chicago White Sox currently have one of the most dynamic young cores in the American League. The team smashed 211 home runs in 2026 (Munetaka Murakami hit 35), the fifth-highest total in Major Le\u2026 [+5577 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "WSB Cox",
+      "title": "Atlanta Hawks forms skate team, debuting this weekend",
+      "description": "The Atlanta Hawks announced the launch of their inaugural Flight Crew Skate Team, becoming the first sports franchise in Atlanta to introduce a roller-skating team.",
+      "url": "https://sports.yahoo.com/nba/articles/atlanta-hawks-forms-skate-team-155401955.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2c60fb39ac58bf503a7ad294a889072ea7d076be4b26888f75795661defbebd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwsb_cox_articles_232%2F9149e2d22fc977951ed1623a281d1fe3.jpg",
+      "publishedAt": "2026-12-17T15:54:01Z",
+      "content": "The Atlanta Hawks announced the launch of their inaugural Flight Crew Skate Team, becoming the first sports franchise in Atlanta to introduce a roller-skating team.\r\n[DOWNLOAD: Free WSB-TV News app f\u2026 [+2125 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Mariam Rizk, Hatem Maher",
+      "title": "Stray dogs a growing menace in Egypt as human and canine populations rise...",
+      "description": "Stray dogs a growing menace in Egypt as human and canine populations rise...\r\n\n \n \n \n (Second column, 13th story, link)\r\n\n \r\n\n \r\n\n \n \n Drudge Report Feed needs your support!\u00a0\u00a0 Become a Patron",
+      "url": "https://www.yahoo.com/news/world/articles/stray-dogs-growing-menace-egypt-144136865.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7b3ffbbec4203f48888a8277679ca68accf58991da7e7519589918c154b2f943/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fc8eb96dd1c8dc96fb71bb5f494b2d240.jpg_up.jpg",
+      "publishedAt": "2026-12-17T15:28:36Z",
+      "content": "By Mariam Rizk and Hatem Maher\r\nCAIRO, Dec 17 (Reuters) - The stray dogs of Egypt can be seen snoozing in the shade of a date palm or pilfering a fava-bean falafel from a rubbish bin. For centuries t\u2026 [+3149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forbes"
+      },
+      "author": "Eric Macramalla",
+      "title": "Hockey Canada vs. The IIHF: The Money Behind The Maple Leaf Dispute",
+      "description": "Why Hockey Canada and the IIHF are fighting over the iconic maple leaf jersey, the money behind the dispute, the legal battle and how it could be resolved.",
+      "url": "https://www.forbes.com/sites/ericmacramalla/2026/12/17/hockey-canada-vs-the-iihf-the-money-behind-the-maple-leaf-dispute/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/1158130aa900c3d3d26463022effd06c44fe1682f24d0e0acd7936784d5ff8c2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F54c5e9964430f6a8072dd4937e3eeb56.jpg_up.jpg",
+      "publishedAt": "2026-12-17T15:25:09Z",
+      "content": "When Canada takes to the ice at the World Junior Hockey Championship on Boxing Day, you may not see the iconic maple leaf crest. Hockey Canada and the International Ice Hockey Federation (IIHF) are a\u2026 [+2944 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Nick Bromberg",
+      "title": "College Football Playoff viewer's guide: Everything you need to know ahead of the first-round games",
+      "description": "The final 12-team College Football Playoff is here.",
+      "url": "https://sports.yahoo.com/college-football/article/college-football-playoff-viewers-guide-everything-you-need-to-know-ahead-of-the-first-round-games-152241965.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/212c112fa7ee50931f0fdfd93eb67b495eea3556de2025306cc498def660ef0e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1789792d-b3d5-4317-91d2-3cb627d4b9e2",
+      "publishedAt": "2026-12-17T15:22:41Z",
+      "content": "The final 12-team College Football Playoff is here.\r\nFittingly, it begins with an eligibility controversy, as Texas Tech QB Thomas Castellanos' status for the postseason was suddenly in doubt this we\u2026 [+6568 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Frank Schwab",
+      "title": "NFL Thursday Night Football preview: 49ers and Chargers have had much different seasons",
+      "description": "The 49ers are chasing a Super Bowl while the Chargers are in play for the top pick in the draft.",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-thursday-night-football-preview-49ers-and-chargers-have-had-much-different-seasons-150305675.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2e6d4aa982cdbf71591280e1f536ac0fcf7e7079591fc0a891daea65e8b5ae9d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F36dd4237-f161-46fc-bd8a-5c82ecc4f2ad",
+      "publishedAt": "2026-12-17T15:03:05Z",
+      "content": "The Los Angeles Chargers and San Francisco 49ers began the season on somewhat equal planes. Or so we thought.\r\nThe Chargers were 11-6 last season and the 49ers were 12-5. If there was a quarterback w\u2026 [+5624 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Lauren Miller",
+      "title": "Kalamazoo Speedway Rejoins NASCAR in 2027. The Bigger Prize Is a Friday-Saturday Michigan Double.",
+      "description": "Kalamazoo Speedway returns to NASCAR sanctioning in 2027 for its 77th season. Photo: Kalamazoo Speedway Kalamazoo Speedway returns to NASCAR sanctioning in 2027, pairing Friday nights with Berlin Raceway's Saturdays. Here's what it means. The post Kalamazoo S\u2026",
+      "url": "https://sports.yahoo.com/nascar/articles/kalamazoo-speedway-rejoins-nascar-2027-142830396.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/1207e350fcc465edf0286d3d4b5388532e8978d9d3b9f9e02a63fb905b67b398/lightyear_networkapi/resizefill_w1125_h838%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2F6269dbb258d567418728b7a731c0e6f6.png_up.jpg",
+      "publishedAt": "2026-12-17T14:28:30Z",
+      "content": "Carson Hocevar didn't buy his hometown track, but he's about to spend 2027 helping sell it, and Kalamazoo Speedway just gave him a much better pitch: NASCAR is back on the gate for the first time sin\u2026 [+5294 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forbes"
+      },
+      "author": "Peter Chawaga",
+      "title": "Yankees Infield Slugger Suffers Unfortunate Injury Setback During Lockout",
+      "description": "The New York Yankees received a harsh update on their key infield trade addition after a 30 home run season.",
+      "url": "https://www.forbes.com/sites/peterchawaga/2026/12/17/yankees-infield-slugger-suffers-unfortunate-injury-setback-during-lockout/",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/4b2ab2a668a81caf372e1fb678333d03bd5edc2652e7f7bbccf34ed76a888a5d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F86a7416d405fcd3a7719a15c8b8bd700.jpg_up.jpg",
+      "publishedAt": "2026-12-17T13:36:22Z",
+      "content": "The New York Yankees have spent much of the offseason reshaping their roster for another run at a World Series, but the ongoing MLB lockout has complicated their ability to address several remaining \u2026 [+2940 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "EL Puckett",
+      "title": "Today in Motorsport History, December 17: 3.2 Million Bricks, a Frozen Speed Trial and the Day Indy Became the Brickyard",
+      "description": "A 1909 bird's-eye illustration of the Indianapolis Motor Speedway, published in Automotive Industries before the track opened. Via Wikimedia Commons, public domain On Dec. 17, 1909, Indiana\u2019s governor set a commemorative brick at the Indianapolis Motor Speedw\u2026",
+      "url": "https://sports.yahoo.com/indycar/articles/today-motorsport-history-december-17-133457315.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/b360c8388d150aead4d610872217f408982f602e46cea73367278956ba9ef9d7/lightyear_networkapi/resizefill_w900_h580%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2F2880436b30ddad1bd702d8b6d2134f44.png_up.jpg",
+      "publishedAt": "2026-12-17T13:34:57Z",
+      "content": "Before Takuma Sato rolls out for another Indy 500 next May, remember that the ground under his tires got its start on a frozen Friday 117 years ago today. On Dec. 17, 1909, Indiana Gov. Thomas R. Mar\u2026 [+6375 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "BBC",
+      "title": "Pick of the stats: Wrexham v QPR",
+      "description": "The key stats before Wrexham's clash with QPR in the Championship on Saturday.",
+      "url": "https://www.bbc.com/sport/football/articles/cmlydd79qzygo",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
+      "publishedAt": "2026-12-17T13:26:23Z",
+      "content": "QPR will hope to keep their Championship play-off ambitions on track when they visit Wrexham on Saturday afternoon (15:00 GMT).\r\nThe Rs ended a four-game winless streak (D2 L2) with a 3-2 home win ag\u2026 [+1085 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Kendall Baker, Jeff Tracy, Neil Paine, Dylan Dittrich",
+      "title": "\u00a0Y! Sports AM: Catch me if you can",
+      "description": "49ers QB Brock Purdy is a heavy favorite to win NFL MVP. Can a pair of non-QBs having historic seasons catch him down the stretch?",
+      "url": "https://sports.yahoo.com/college-football/articles/y-sports-am-catch-125411398.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/33306742b373b2f77e8b1084cb3422289eaabafc9dab59f7d5aed6a665752580/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fyahoo_sports_am_newsletters_819%2F2a0ad1b6e4a665493f13f194310c431d.jpg",
+      "publishedAt": "2026-12-17T12:54:11Z",
+      "content": "Yahoo Sports AM is our daily newsletter that keeps you up to date on all things sports. Sign up here to get it every weekday morning.\r\nCollege football news: The CFP says Texas Tech will forfeit its \u2026 [+15088 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Alex Howell",
+      "title": "England's esports team crowned champions of Europe",
+      "description": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "url": "https://www.bbc.com/news/articles/c65y110zw4xwo",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/f87a17b4c45ab67d31093df5e300c491616f056c6eaf2ef9934876e3c3ee5948/lightyear_networkapi/resizefill_w885_h498%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fcc9b47f68818d50f486ceadf251becad.jpg_up.jpg",
+      "publishedAt": "2026-12-17T12:38:41Z",
+      "content": "England's eLions gaming squad have been crowned champions after winning the UEFA eEuropean Championships.\r\nThe eLions' win came after lead England player Donovan \"Tekkz\" Hunt defeated Portugal's Jo\u00e3o\u2026 [+2317 chars]"
+    },
     {
       "source": {
         "id": null,
@@ -728,578 +1300,6 @@
       "urlToImage": null,
       "publishedAt": "2026-12-16T13:30:00Z",
       "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us\u2026 [+1173 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Kendall Baker, Jeff Tracy, Neil Paine, Dylan Dittrich",
-      "title": "\u00a0Y! Sports AM: How CFP teams were built",
-      "description": "How much have transfers shaped this year\u2019s 12 College Football Playoff teams?",
-      "url": "https://sports.yahoo.com/college-football/articles/y-sports-am-cfp-teams-131539263.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/984986c5ecc0e9f8132e65ec49c96462b9120e4081aa94ae8ecab20d14edd786/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fyahoo_sports_am_newsletters_819%2F970477e3d19d0f1cd1c64c7a64c1719b.png",
-      "publishedAt": "2026-12-16T13:15:39Z",
-      "content": "Yahoo Sports AM is our daily newsletter that keeps you up to date on all things sports. Sign up here to get it every weekday morning.\r\nHouse passes PCSA: House lawmakers on Tuesday passed an amended \u2026 [+13356 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u967d\u660e\u6d77\u6d0b\u6587\u5316\u85dd\u8853\u9928 \u7372\u74b0\u5883\u90e8\u74b0\u6559\u8a2d\u65bd\u5834\u6240\u8a8d\u8b49",
-      "description": "\u967d\u660e\u6d77\u6d0b\u6587\u5316\u85dd\u8853\u9928\u65bc\u4eca\u5e74\u5341\u6708\u4e8c\u5341\u65e5\u901a\u904e\u74b0\u5883\u90e8\u74b0\u5883\u6559\u80b2\u8a2d\u65bd\u5834\u6240\u8a8d\u8b49\uff0c\u65bc\u6628\uff08\u5341\u516d\uff09\u65e5\u8209\u8fa6\u300c\u74b0\u5883\u6559\u80b2\u8a2d\u65bd\u5834\u6240\u63ed\u724c\u5100\u5f0f\u300d\uff0c\u6b63\u5f0f\u6210\u70ba\u57fa\u9686\u5e02\u63a8\u52d5\u74b0\u5883\u6559\u80b2\u91cd\u8981\u5834\u57df\u3002\u8ab2\u7a0b\u4ee5\u967d\u660e\u6d77\u904b\u4f01\u696dESG\u7406\u5ff5\u53ca\u822a\u904b\u5c08\u696d\u70ba\u57fa\u790e\uff0c\u7d50\u5408\u9928\u820d\u9130\u8fd1\u57fa\u9686\u6e2f\u7684\u5730\u7406\u512a\u52e2\u8207\u74b0\u5883\u8cc7\u6e90\uff0c\u898f\u5283\u300c\u8239\u54e1\u9632\u707d\u300d\u3001\u300c\u6d77\u6d0b\u751f\u614b\u4fdd\u80b2\u300d\u53ca\u300c\u6c23\u5019\u8b8a\u9077\u300d\u4e09\u5957\u74b0\u5883\u6559\u80b2\u6559\u6848\uff0c\u5c07\u822a\u904b\u7522\u696d\u6c38\u7e8c\u5be6\u8e10\u8207\u6d77\u6d0b\u74b0\u5883\u8b70\u984c\u878d\u5165\u6559\u5b78\uff0c\u4e26\u900f\u904e\u9928\u5167\u5c55\u89bd\u53ca\u57fa\u9686\u6e2f\u5be6\u5730\u74b0\u5883\uff0c\u5f15\u5c0e\u5b78\u54e1\u8a8d\u8b58\u822a\u904b\u7522\u696d\u904b\u4f5c\u3001\u6e2f\u53e3\u74b0\u5883\u8207\u6d77\u6d0b\u6c38\u7e8c\u9593\u9023\u7d50\uff0c\u6df1\u5316\u6d77\u6d0b\u74b0\u5883\u6559\u80b2\u3002\u967d\u660e\u6d77\u6d0b\u6587\u5316\u85dd\u8853\u9928\u4f4d\u65bc\u57fa\u9686\u6e2f\u524d\uff0c\u5efa\u7bc9\u65bc\u4e00\u4e5d\u4e00\u4e94\u5e74\u5b8c\u5de5\uff0c\u6b77\u7d93\u65e5\u672c\u90f5\u8239\u682a\u5f0f\u6703\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c82207a-7b31-49d8-ad12-3cb5f6d505f8",
-      "urlToImage": null,
-      "publishedAt": "2026-12-16T12:56:59Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "Adam Schefter shares what NFL coaches said to him about Jeremiah Smith",
-      "description": "Ohio State Buckeyes WR Jeremiah Smith might be coming into the NFL in the 2027 Draft with incredible hype behind him. Smith became the fifth WR in NCAA history to win the Heisman Trophy after ridiculous production over the 2026 season despite the Buckeyes str\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8f48d9da-674c-4ba0-84b5-1ec911b30cf8",
-      "urlToImage": null,
-      "publishedAt": "2026-12-16T12:30:00Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us\u2026 [+1173 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Forbes"
-      },
-      "author": "Peter Chawaga",
-      "title": "Yankees\u2019 Outfield Slugger Castoff Leaves MLB Shortly After Cut",
-      "description": "The New York Yankees\u2019 23-year-old pickup has decided to leave affiliated baseball shortly after joining the organization.",
-      "url": "https://www.forbes.com/sites/peterchawaga/2026/12/16/yankees-outfield-slugger-castoff-leaves-mlb-shortly-after-cut/",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/2c0ca5c8adbb07bde698263801295e9edb6052de21041a4a903ec13b08d181b3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F33edb3e1c960ea976ba5f99522499e01.jpg_up.jpg",
-      "publishedAt": "2026-12-16T12:30:00Z",
-      "content": "After a disappointing postseason exit, the Yankees are once again focused on reloading their major league roster with win-now talent.\r\nThe team spent the brief offseason period before the MLB lockout\u2026 [+2989 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u967d\u660e\u6d77\u6d0b\u6587\u5316\u85dd\u8853\u9928\u7372\u74b0\u5883\u90e8\u8a8d\u8b49",
-      "description": "\u967d\u660e\u6d77\u6d0b\u6587\u5316\u85dd\u8853\u9928\u901a\u904e\u74b0\u5883\u90e8\u74b0\u5883\u6559\u80b2\u8a2d\u65bd\u5834\u6240\u8a8d\u8b49\uff0c\u65bc\u6628\uff08\u5341\u516d\uff09\u65e5\u8209\u8fa6\u300c\u74b0\u5883\u6559\u80b2\u8a2d\u65bd\u5834\u6240\u63ed\u724c\u5100\u5f0f\u300d\uff0c\u6b63\u5f0f\u6210\u70ba\u57fa\u9686\u5e02\u63a8\u52d5\u74b0\u5883\u6559\u80b2\u7684\u91cd\u8981\u5834\u57df\uff08\u898b\u4e0b\u5716\uff09\u3002\u8ab2\u7a0b\u4ee5\u967d\u660e\u6d77\u904b\u4f01\u696dESG\u7406\u5ff5\u53ca\u822a\u904b\u5c08\u696d\u70ba\u57fa\u790e\uff0c\u7d50\u5408\u9928\u820d\u9130\u8fd1\u57fa\u9686\u6e2f\u7684\u5730\u7406\u512a\u52e2\u8207\u74b0\u5883\u8cc7\u6e90\uff0c\u898f\u5283\u300c\u8239\u54e1\u9632\u707d\u300d\u3001\u300c\u6d77\u6d0b\u751f\u614b\u4fdd\u80b2\u300d\u53ca\u300c\u6c23\u5019\u8b8a\u9077\u300d\u4e09\u5957\u74b0\u5883\u6559\u80b2\u6559\u6848\uff0c\u5c07\u822a\u904b\u7522\u696d\u7684\u6c38\u7e8c\u5be6\u8e10\u8207\u6d77\u6d0b\u74b0\u5883\u8b70\u984c\u878d\u5165\u6559\u5b78\uff0c\u4e26\u900f\u904e\u9928\u5167\u5c55\u89bd\u53ca\u57fa\u9686\u6e2f\u5be6\u5730\u74b0\u5883\uff0c\u5f15\u5c0e\u5b78\u54e1\u8a8d\u8b58\u822a\u904b\u7522\u696d\u904b\u4f5c\u3001\u6e2f\u53e3\u74b0\u5883\u8207\u6d77\u6d0b\u6c38\u7e8c\u4e4b\u9593\u7684\u9023\u7d50\uff0c\u6df1\u5316\u6d77\u6d0b\u74b0\u5883\u6559\u80b2\u3002\u967d\u660e\u6d77\u6d0b\u6587\u5316\u85dd\u8853\u9928\u4f4d\u65bc\u57fa\u9686\u6e2f\u524d\uff0c\u5efa\u7bc9\u65bc\u4e00\u4e5d\u4e00\u4e94\u5e74\u5b8c\u5de5\uff0c\u6b77\u7d93\u65e5\u672c\u90f5\u8239\u682a\u5f0f\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_64355413-beac-48b8-bd1a-4442f583e149",
-      "urlToImage": null,
-      "publishedAt": "2026-12-16T11:19:33Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "115\u5e74\u6843\u91d1\u4f01\u696d\u734e\u9812\u734e\u5178\u79ae\u3000\u5f35\u5e02\u9577\u80af\u5b9a\u4f01\u696dESG\u5be6\u8e10\u6210\u679c\u3000\u651c\u624b\u63a8\u52d5\u6843\u5712\u6c38\u7e8c\u767c\u5c55",
-      "description": "\u6843\u5712\u5e02\u9577\u5f35\u5584\u653f\u4eca\uff0816\uff09\u65e5\u4e0b\u5348\u65bc\u6843\u5712\u5e02\u7d9c\u5408\u6703\u8b70\u5ef3\u51fa\u5e2d\u300c115\u5e74\u6843\u91d1\u4f01\u696d\u734e\u9812\u734e\u5178\u79ae",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_463d7337-ac23-412a-bc27-b64a5327ac03",
-      "urlToImage": null,
-      "publishedAt": "2026-12-16T10:45:07Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u653f\u7b56\u5347\u7d1a\u5e36\u52d5\u5168\u9f61\u9632\u8b77 51\u5bb6\u4f01\u696d\u97ff\u61c9\u300c\u9632\u75ab\u5c16\u5175\u734e\u300d\u518d\u7834\u7d00\u9304",
-      "description": "\u53f0\u7063\u75ab\u82d7\u63a8\u52d5\u5354\u6703\uff08TIVS\uff0916\u65e5\u8209\u8fa6\u7b2c\u5341\u4e00\u5c46\u300c\u4f01\u696d\u9632\u75ab\u806f\u76df\u66a8\u9632\u75ab\u5c16\u5175\u734e\u300d\u9812\u734e\u5178\u79ae\uff0c\u4eca\u5e74\u300c\u4f01\u696d\u9632\u75ab\u5c16\u5175\u734e\u300d\u5171\u5438\u5f1551\u5bb6\u4f01\u696d\u53c3\u8207\u97ff\u61c9\uff0c\u5176\u4e2d34\u5bb6\u596a\u5f97\u6700\u9ad8\u69ae\u8b7d\u300c\u91d1\u734e\u300d\uff0c\u5bb6\u6578\u96d9\u96d9\u5237\u65b0\u6b77\u5c46\u7d00\u9304\uff0c\u986f\u793a\u8077\u5834\u9632\u75ab\u5df2\u6210\u70ba\u4f01\u696dESG\u8207\u5065\u5eb7\u6cbb\u7406\u7684\u6838\u5fc3\u6307\u6a19\u3002\u885b\u798f\u90e8\u75be\u7ba1\u7f72\u9577\u7f85\u4e00\u921e\u9577\u9ad8\u5ea6\u80af\u5b9a\u4f01\u696d\u754c\u5c0d\u9632\u75ab\u7684\u6295\u5165\uff0c\u6307\u51fa\u653f\u5e9c\u63a8\u52d5\u516c\u8cbb\u653f\u7b56\u7684\u540c\u6642\uff0c\u66f4\u9700\u8981\u4f01\u696d\u5171\u540c\u5efa\u7acb\u8077\u5834\u5065\u5eb7\u4fc3\u9032\u6587\u5316\u3002\u53f0\u7063\u75ab\u82d7\u63a8\u52d5\u5354\u6703\u89c0\u5bdf\uff0c\u4eca\u5e74\u5f97\u734e\u4f01\u696d\u7684\u9632\u75ab\u7b56\u7565\u5c55\u73fe\u51fa\u300c\u591a\u5143\u9078\u64c7\u3001\u7cbe\u6e96\u885b\u6559\u3001\u9577\u671f\u6df1\u8015\u300d\u4e09\u5927\u5347\u7d1a\u4eae\u9ede\uff1a\u4e0d\u50c5\u6253\u7834\u904e\u53bb\u55ae\u4e00\u6d41\u611f\u75ab\u82d7\u88dc\u52a9\u7684\u6846\u67b6\uff0c\u7d1b\u7d1b\u63d0\u4f9b\u80ba\u708e\u93c8\u7403\u83cc\u3001\u8178\u75c5\u6bd2\u6216\u7834\u50b7\u98a8\u7b49\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7f07e727-e5a0-47b8-97a6-a204f84d7417",
-      "urlToImage": null,
-      "publishedAt": "2026-12-16T09:50:57Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Nick Mashiter - Football news reporter, Chris Collinson BBC Sport statistician",
-      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
-      "description": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
-      "url": "https://www.bbc.com/sport/football/articles/c5y4jz22v4lro",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/fa920c303fcd6fcb2401109f742632baeda05833aa2e207d9688788347b20540/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F60c01cb454fe08d29168b2674cff7763.jpg_up.jpg",
-      "publishedAt": "2026-12-16T08:25:22Z",
-      "content": "\"Sacked in the morning,\" chanted the Ipswich fans.\r\nThe jeers were directed towards boss Gary O'Neil as Newcastle raced into a 3-0 lead at Portman Road after just 10 minutes on Saturday.\r\nIt could pr\u2026 [+5518 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Simon Stone",
-      "title": "How Man Utd youngsters can help first-team situation",
-      "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
-      "url": "https://www.bbc.com/sport/football/articles/cmg467vwdkp9o",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/13efdd0a72611011252ea1dc10690a58cea2beb1dd6af6ff56d3953fd18761db/lightyear_networkapi/resizefill_w917_h516%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F2d068edac3a1f6bbf2e83997d29d49e9.jpg_up.jpg",
-      "publishedAt": "2026-12-16T07:52:53Z",
-      "content": "Manchester United Under-21s boss Adam Lawrence has urged the club's youngsters not to be satisfied with going to train with Mauricio Pochettino's senior squad just to make the numbers up.\r\nPochettino\u2026 [+5162 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Neil Johnston BBC Sport football reporter in Milan",
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "description": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-      "url": "https://www.bbc.com/sport/football/articles/cqkg7v19w9jeo",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/c4df5c1f320d6e3d5b53bf3188b08e120f06ff80103e792a803f0496ccbe0330/lightyear_networkapi/resizefill_w938_h528%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F74f120c352680d94b187b8c26e21a1f8.png_up.jpg",
-      "publishedAt": "2026-12-16T07:28:36Z",
-      "content": "\"Ruben Amorim often refers to Manchester United in his press conferences without actually naming them,\" says Serie A football commentator Patrick Kendrick.\r\n\"He'll say things like 'at my previous clu\u2026 [+8365 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Shahid HASHMI",
-      "title": "Pakistan's T20 league challenges IPL supremacy with big-money signings",
-      "description": "Pakistan is taking its bitter rivalry with India into the lucrative world of T20 cricket, luring stars such as Australia's Mitchell Marsh, but the spending spree is raising questions over financial sustainability.- Spending spree -\nDoubts are already being ex\u2026",
-      "url": "https://sports.yahoo.com/cricket/articles/pakistans-t20-league-challenges-ipl-072153779.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/c92485749322afe06cdc5c48414fa06da5a72962238858d95bda5b2971cf723c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F0153292809a38163cee6a74e1b80da20.jpg_up.jpg",
-      "publishedAt": "2026-12-16T07:21:53Z",
-      "content": "Pakistan is taking its bitter rivalry with India into the lucrative world of T20 cricket, luring stars such as Australia's Mitchell Marsh, but the spending spree is raising questions over financial s\u2026 [+4180 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "ANNE M. PETERSON",
-      "title": "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers",
-      "description": "(AP) \u2014 Nikola Jokic scored 30 points before he was ejected in the fourth quarter for an altercation with Portland guard Ja Morant, and the Denver Nuggets handed the Trail Blazers their fourth straight loss with a 120-111 victory Tuesday night. The teams clash\u2026",
-      "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-scores-30-points-071345584.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/39aebbc840b08f21677ed4747f1a4b833488bdf212390b5162f901fc321a377c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F15cd0f6177569809d5f50cd22920e814.jpg",
-      "publishedAt": "2026-12-16T07:13:45Z",
-      "content": "PORTLAND, Ore. (AP) Nikola Jokic scored 30 points before he was ejected in the fourth quarter for an altercation with Portland guard Ja Morant, and the Denver Nuggets handed the Trail Blazers their f\u2026 [+1670 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Sally Hurst",
-      "title": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
-      "description": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
-      "url": "https://www.bbc.com/sport/sport-climbing/articles/cm1ewy04gw17o",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/fd75954d361f989af49824355a28f50c83380646ff2b8b0a1b68a7b389c4f757/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fe24e424bf4ea0344e931d04df40da502.jpg",
-      "publishedAt": "2026-12-16T06:44:21Z",
-      "content": "\"I think there's a bit of an assumption that climbers are adrenaline junkies, and I think that's absolutely not the case.\"\r\nInstead, Abbie Robinson says they are \"massive nerds\" who love the mental c\u2026 [+4238 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Live Reporting, Edited by Owen Amos",
-      "title": "Burnham says there will be \u00a3150 fee on all households to fund BBC",
-      "description": "If approved by Parliament, the fee would replace the TV licence - currently \u00a3180 - by 2028. The PM says it will be enforced within \"the existing system\".",
-      "url": "https://www.bbc.com/news/live/cwe9kyk080eyt",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7930/live/62d85780-f919-11f1-82c0-4df17a7fd7e0.jpg",
-      "publishedAt": "2026-12-16T06:37:50Z",
-      "content": "Speaking to the BBC at the G20 summit in Florida, Andy Burnham announced a \"new deal for the British public\", which would lead to a \"permanently lower licence fee\".\r\nHe said \"everybody will be asked \u2026 [+667 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Jori Epstein",
-      "title": "Every NFL head coach has lasted through Week 14 for first time in a decade. Will a 20-year streak break next?",
-      "description": "Conversations with five league sources describe a confluence of factors that led to an outcome no one would have predicted. One NFC exec: \"There's no belle of the ball this year that you want to get to the front of the line for.\"",
-      "url": "https://sports.yahoo.com/nfl/article/every-nfl-head-coach-has-lasted-through-week-14-for-first-time-in-a-decade-will-a-20-year-streak-break-next-040430370.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d5a7e039f6f97b110b860be87bc6ff185a7685a1d17507e613b35449da3d61a4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F52ef2861-6e9c-435f-8de3-7ea027febe77",
-      "publishedAt": "2026-12-16T04:04:30Z",
-      "content": "Last year, the wave began in October.\r\nThe Tennessee Titans fired head coach Brian Callahan on Oct. 13 just 23 games into his franchise tenure, and the New York Giants dismissed Brian Daboll shortly \u2026 [+9335 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "ANNE M. PETERSON",
-      "title": "Damian Lillard says he doesn't have a blood clot as Blazers await clearance for his return",
-      "description": "(AP) \u2014 As the Trail Blazers awaited clearance for Damian Lillard to return to play from a calf issue, Portland's veteran guard said he did not have a blood clot. Lillard was not available for Tuesday night's game against the Denver Nuggets because of right ca\u2026",
-      "url": "https://sports.yahoo.com/nba/articles/damian-lillard-says-doesnt-blood-034336374.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/9ce4bdb304be28457b5c33956a84a6718337ae42ed0b270ef8a05bbe8b29b9f7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F64d047c3a5f397991f8a8433a0e5d4f5.jpg",
-      "publishedAt": "2026-12-16T03:43:36Z",
-      "content": "PORTLAND, Ore. (AP) As the Trail Blazers awaited clearance for Damian Lillard to return to play from a calf issue, Portland's veteran guard said he did not have a blood clot.\r\nLillard was not availab\u2026 [+1492 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Steve Holland, Simon Lewis, Courtney Rozen, Andrea Shalal",
-      "title": "Lavish dinners and competing agendas: 5 takeaways from Trump's G20 summit",
-      "description": "By Steve Holland, Simon Lewis, Courtney Rozen and Andrea Shalal DORAL, Florida, Dec 15 (Reuters) - US President Donald Trump hosted world leaders at his Florida golf resort for a second day on Tuesday, discussing artificial intelligence before meeting Chinese\u2026",
-      "url": "https://uk.news.yahoo.com/g20-takeaways-boost-russia-warm-214802946.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/e0b81e41cb49425ef50e774d618d2e7e122ed36ac4b3d7e8139425b05a9d1879/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F889adf04bb43f8cecea9ab91a0be0d87.jpg_up.jpg",
-      "publishedAt": "2026-12-16T03:28:40Z",
-      "content": "By Steve Holland, Simon Lewis, Courtney Rozen and Andrea Shalal\r\nDORAL, Florida, Dec 15 (Reuters) - US President Donald Trump hosted world leaders at his Florida golf resort for a second day on Tuesd\u2026 [+7534 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Reuters",
-      "title": "PUMPS ORACLE",
-      "description": "PUMPS ORACLE\r\n\n \n \n \n (Main headline, 2nd story, link)\r\n\n \r\n\n \r\n\n \n Related stories:NVIDIA LOSES HALF OF VALUE IN WEEKS!\r\nBANKS ENTER BEAR MARKET\r\nWALL STREET RED FOR YEAR",
-      "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/ef0bbb8a3a3d4012a2de937a56d7e4f45c60c73948c8af5d624dc9865a133e9d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F4a85cc7cabcca34cc7aa49dfcb7ce3d6.jpg_up.jpg",
-      "publishedAt": "2026-12-16T03:01:36Z",
-      "content": "Dec 15 (Reuters) - Nvidia is the supplier behind a $15.7 billion financing facility that Oracle disclosed this week, Semafor reported on Tuesday, a deal that would deepen the chipmaker's role in fund\u2026 [+1468 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Forbes"
-      },
-      "author": "Brian Mazique",
-      "title": "Devin Haney's San Francisco Homecoming Nearly Came Apart Over VADA Testing",
-      "description": "Haney vs. Paro is Saturday, Dec. 19, at Chase Center on DAZN PPV at 8 p.m. ET. How to watch, the card and what both fighters told me about the VADA dispute.",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/15/devin-haneys-san-francisco-homecoming-nearly-came-apart-over-vada-testing/",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/e3db2b11078425a75d544b6472d0bd5b391d4cf262b7e0927453846858344fd4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fa438ece1c099b7122c127c09faf67972.jpg_up.jpg",
-      "publishedAt": "2026-12-16T02:39:52Z",
-      "content": "Devin Haney will battle Liam Paro in a welterweight unification fight at Chase Center in San Francisco, but to say this one came about in an unusual way is an understatement.\r\nSix months ago, almost \u2026 [+4496 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "The Associated Press",
-      "title": "Dawson scores 19, Morehead State downs North Alabama 80-69",
-      "description": "(AP) \u2014 Chase Dawson scored 19 points as Morehead State beat North Alabama 80-69 on Tuesday.Dawson also contributed five assists for the Eagles (5-7).",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/dawson-scores-19-morehead-state-002225981.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-      "publishedAt": "2026-12-16T00:22:25Z",
-      "content": "MOREHEAD, Ky. (AP) Chase Dawson scored 19 points as Morehead State beat North Alabama 80-69 on Tuesday.\r\nDawson also contributed five assists for the Eagles (5-7). Kenyata Carbon scored 14 points and\u2026 [+559 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "EL Puckett",
-      "title": "A 59-Car European GT3 Entry List Had 1 Corvette. The Shop Behind Chevy\u2019s Newest IMSA Customer Ran 2 McLarens in It",
-      "description": "Inception Racing\u2019s No. 70 Ferrari 296 GT3 at the 2025 Six Hours of the Glen. The Optimum-run team swaps Ferrari for Corvette in 2027. Photo: SmackJam via Wikimedia Commons (CC BY-SA 4.0) Inception Racing's switch to Corvette puts a European McLaren shop insid\u2026",
-      "url": "https://sports.yahoo.com/f1/articles/59-car-european-gt3-entry-000000803.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/5c9120d3c339cbdff66e69bda5b9dde187d05c65ec8a436ed0a562422ebec15e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2F5bc39444d476bef005bde6b473fc9622.png",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "content": "Chevrolet spent its Corvette Z06 GT3.R EVO reveal talking about reliability, serviceability and operating costs, which is a funny way to sell a race car until you look at who's buying. One of the new\u2026 [+7582 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "WILL GRAVES",
-      "title": "The Steelers are 2-5 on the road this season, and time is running out to improve",
-      "description": "PITTSBURGH (AP) \u2014 It was the kind of game the Pittsburgh Steelers feel they're built to win. All under the primetime lights.",
-      "url": "https://sports.yahoo.com/nfl/articles/steelers-2-5-road-season-233836903.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/5bd37a1dd46a54d3aceae21ff7d90847fbc70bec977732e55865270db51e9a33/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fd605787114a12acad0b6184301937f6b.jpg",
-      "publishedAt": "2026-12-15T23:38:36Z",
-      "content": "PITTSBURGH (AP) It was the kind of game the Pittsburgh Steelers feel they're built to win.\r\nRainy. Physical. Big stakes. Playoff atmosphere. All under the primetime lights.\r\nAnd yet Monday night's lo\u2026 [+4913 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Ben Fowlkes",
-      "title": "Muhammad Ali\u2019s final fight, 45 years later: The cowbell, the con men, and the sad, surreal end to the greatest story boxing ever told",
-      "description": "One writer said it was \"like watching a king ride into exile on the back of a garbage truck.\" More than four decades later, Ali's last fight remains a largely forgotten chapter in one of the most celebrated lives of the 20th century \u2014 and perhaps its stranges\u2026",
-      "url": "https://sports.yahoo.com/boxing/article/muhammad-alis-final-fight-45-years-later-the-cowbell-the-con-men-and-the-sad-surreal-end-to-the-greatest-story-boxing-ever-told-233544304.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/ae6a349f0f3f9abdae5d03e4c6cd5310dcd46c3561efdc9a26affb56f84b53b3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-prestigeart-120826-45-years-since-muhammad-ali-s-final-fight-anniversary-piece_7931.jpg",
-      "publishedAt": "2026-12-15T23:35:44Z",
-      "content": "The greatest heavyweight of all time ended his career fighting in a half-full, not quite finished stadium in the Bahamas on one balmy night 45 years ago this month. Tickets were cheap, with some goin\u2026 [+32587 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Shamoon Hafez",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "description": "Rayan Cherki has warmed the bench instead of gracing the pitch recently, but the mercurial Frenchman showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-      "url": "https://www.bbc.com/sport/football/articles/cqdj1vzym0rpo",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6026dcc237e2d8d9c137acd29ac8b9326f164ebfe63210a6249d25f99d2b8790/lightyear_networkapi/resizefill_w986_h555%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F0f0abfde09b4028e55c70fd60fd2cf0b.jpg",
-      "publishedAt": "2026-12-15T23:29:49Z",
-      "content": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday night.\r\nManag\u2026 [+5192 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Ben Werschkul",
-      "title": "Defense bill stalls again in the House, leaving new chip export rules in limbo",
-      "description": "An annual defense policy bill that is laden with key business provisions, including chip export controls, failed to advance in the House on Tuesday, leaving little time for the measure to pass before the end of the year.Lawmakers deadlocked on a procedural vo\u2026",
-      "url": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/7bdc0a2acf3bfed388d60808febae05d90ebc065545088267412469a0b91ffed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa13fb7ff-7f29-4847-bd1f-e3b1b95ee003",
-      "publishedAt": "2026-12-15T23:13:57Z",
-      "content": "An annual defense policy bill that is laden with key business provisions, including chip export controls, failed to advance in the House on Tuesday, leaving little time for the measure to pass before\u2026 [+5969 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Jenna Harner",
-      "title": "Steelers sticking with Mason Rudolph while working to solve offensive woes",
-      "description": "The Steelers are now preparing for their upcoming game against Baltimore, with McCarthy stating clearly that Rudolph will remain the starter as the team aims to secure a win in the division.",
-      "url": "https://sports.yahoo.com/nfl/articles/steelers-sticking-mason-rudolph-while-230111218.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/8bc23f9107fea73ea82d478296e45db755da5aa71c3720930316558dfa604462/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpxi_cox_articles_540%2F644d3ed74ce7fe8f69a3387ea79e73ac.jpg",
-      "publishedAt": "2026-12-15T23:01:11Z",
-      "content": "The Pittsburgh Steelers plan to move forward without changes to their starting quarterback or offensive line following a 27-9 defeat in Jacksonville on Monday night.\r\nHead coach Mike McCarthy says th\u2026 [+1459 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Kyle Matthews",
-      "title": "Broc Feeney Took the Ford Lane to NASCAR. Matt Payne\u2019s Problem Is the Badge, Not the Talent",
-      "description": "Matt Payne\u2019s No. 19 Ford Mustang GT Supercar at the 2026 Adelaide Grand Final parade. Photo: Yu Chu Chin via Wikimedia Commons, CC BY-SA 4.0 Feeney's RFK deal shows the Supercars-to-NASCAR route now runs through manufacturer contracts. That's why Matt Payne's\u2026",
-      "url": "https://sports.yahoo.com/nascar/articles/broc-feeney-took-ford-lane-230000448.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/33714b60b5d384efa3c42ad983e2677116829ccb1048ecfc9ec318b75f782508/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2Fba10efda593ba34d503952fc0b834e42.png",
-      "publishedAt": "2026-12-15T23:00:00Z",
-      "content": "When RFK Racing handed Broc Feeney the No. 99 Ford last week, the Supercars champion got something drivers crossing the Pacific rarely get: he didn't have to choose. Feeney will defend his title with\u2026 [+6508 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u6295\u66f8\uff1a\u5f9e\u7f8e\u570bAI\u5b89\u5168\u7acb\u6cd5\u7684\u6311\u6230\uff0c\u770b\u53f0\u7063\u300a\u4eba\u5de5\u667a\u6167\u57fa\u672c\u6cd5\u300b\u7684\u7f3a\u53e3",
-      "description": "\u694a\u8070\u69ae\uff0f\u516c\u7763\u76df\u8a55\u5be9\u59d4\u54e1\uff0c\u81fa\u7063\u4e2d\u793e\u76e3\u4e8b\uff0cESG\u78b3\u6e1b\u91cf\u806f\u76df\u7406\u4e8b\u9577\uff0c\u4efb\u6559\u65bc\u53f0\u7063\u5e2b\u7bc4\u5927\u5b78 \u83ef\u5e9c\u7684AI\u5b89\u5168\u7acb\u6cd5\uff0c\u9019\u4e00\u9031\u540c\u6642\u51fa\u73fe\u4e86\u6700\u5f37\u7684\u547c\u8072\u8207\u6700\u6162\u7684\u8173\u6b65\u300212\u67088\u65e5\uff0c\u5fae\u8edf\u526f\u8463\u4e8b\u9577\u517c\u7e3d\u88c1\u53f2\u5bc6\u65af\uff08Brad Smith\uff09\u767c\u8868\u9577\u6587\u8207\u767d\u76ae\u66f8\uff0c\u8981\u6c42\u570b\u6703\u57282027\u5e74\u4e0a\u534a\u5e74\u901a\u904e\u5169\u9ee8\u5408\u4f5c\u7684AI\u5b89\u5168\u6cd5\uff0c\u5167\u5bb9\u5305\u62ec\u524d\u6cbf\u6a21\u578b\u4e0a\u5e02\u524d\u7684\u653f\u5e9c\u8a55\u4f30\uff0c\u4ee5\u53ca\u653f\u5e9c\u5728\u5224\u5b9a\u6a21\u578b\u904e\u65bc\u5371\u96aa\u6642\uff0c\u6709\u660e\u78ba\u6cd5\u5f8b\u6b0a\u9650\u66ab\u505c\u6216\u5ef6\u5f8c\u91cb\u51fa\u300212\u670810\u65e5\uff0c\u7f8e\u570b\u773e\u8b70\u9662\u537b\u4ee5197\u7968\u5c0d224\u7968\u5426\u6c7a\u4e86\u570b\u9632\u6388\u6b0a\u6cd5\u6848\u7684\u7a0b\u5e8f\u898f\u5247\uff0c\u9023\u5df2\u6709\u5169\u9ee8\u5171\u8b58\u3001\u8981\u9632\u5835\u5148\u9032\u6676\u7247\u6d41\u5411\u4e2d\u570b\u7684\u689d\u6587\u4e5f\u8ddf\u8457\u5ef6\u5f8c\u3002\u4f01\u696d\u5728\u558a\u7acb\u6cd5\uff0c\u570b\u6703\u9023\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_37d2a538-bad6-4956-a313-c68ce106dcb5",
-      "urlToImage": null,
-      "publishedAt": "2026-12-15T22:20:00Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "AFP",
-      "title": "Golf and equestrianism under threat as 18 sports face play-off for Olympic slots",
-      "description": "Nine Olympic disciplines were on Tuesday told that their\u00a0places in the Brisbane Games in 2032 were under threat and they would undergo a \"combined comparison\" along with nine potential\u00a0newcomers.The Brisbane Games will feature 47 sports - defined as those req\u2026",
-      "url": "https://sports.yahoo.com/olympics/articles/golf-equestrianism-under-threat-18-201907370.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/43bcbdebba03fdc73ed21e8a88e9fed2109a10d81a944b3304ff31776f7b48b7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F98f097fcadfae0cf232dd7010631c515.jpg_up.jpg",
-      "publishedAt": "2026-12-15T20:19:07Z",
-      "content": "Nine Olympic disciplines were on Tuesday told that their places in the Brisbane Games in 2032 were under threat and they would undergo a \"combined comparison\" along with nine potential newcomers.\r\nTh\u2026 [+4007 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u6839\u57fa\u71df\u9020 \u628aESG\u505a\u9032\u6848\u5834",
-      "description": "\u6839\u57fa\u71df\u9020\u80a1\u4efd\u6709\u9650\u516c\u53f8\u54c1\u74b0\u7ba1\u7406\u8655\u8cc7\u6df1\u5354\u7406\u9673\u5049\u658715\u65e5\u51fa\u5e2d\u65fa\u65fa\u4e2d\u6642\u4ee5\u300c\u6c38\u7e8c\uff0c\u4e0d\u53ea\u662f\u8cac\u4efb\uff0c\u66f4\u662f\u5c0d\u793e\u6703\u7684\u627f\u8afe\u300d\u70ba\u4e3b\u984c\u8209\u8fa6\u7684ESG\u8ad6\u58c7\uff0c\u5206\u4eab\u71df\u9020\u696d\u5982\u4f55\u628a\u6c38\u7e8c\u843d\u5be6\u5230\u5de5\u5730\u3002",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_70d1e988-589b-45f1-a7c3-76df141c2e9c",
-      "urlToImage": null,
-      "publishedAt": "2026-12-15T20:10:00Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "EL Puckett",
-      "title": "A Weissach Party, 12 Factory Drivers and 2 Programs: Porsche\u2019s 2027 Roster Has More Stars Than Seats",
-      "description": "Laurin Heinrich shared JDC-Miller MotorSports\u2019 customer Porsche 963 at Watkins Glen in 2026. In 2027 he moves into a full-season Porsche Penske seat. Photo: SmackJam / Wikimedia Commons (CC BY-SA 4.0) Porsche named 12 factory drivers for 2027, but only fields\u2026",
-      "url": "https://sports.yahoo.com/f1/articles/weissach-party-12-factory-drivers-200000396.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/be604f0249407e55165cefcf91cd6acda0aa01a0ebe0c57cfae68a510131c679/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2F38a4eb805b074902c2f38a9f8497ba4e.png",
-      "publishedAt": "2026-12-15T20:00:00Z",
-      "content": "Back in October we argued that Porsche keeps promising IMSA one season at a time, and the 2027 roster Porsche unveiled at its Night of Champions in Weissach on Dec. 5 reads like the next chapter of t\u2026 [+6350 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Dan Titus",
-      "title": "Fantasy Basketball: Nerves starting to kick in over Luka Don\u010di\u0107's latest calf ailment, and more injury notes for every NBA team",
-      "description": "Fantasy basketball analyst Dan Titus examines the injuries riddling the NBA landscape.",
-      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d288175c9430780720afce7a031ebf24457b0fa5cde825597d4e1e2cf266649b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1ca09266-9482-45a8-be98-2d44acd94734",
-      "publishedAt": "2026-12-15T17:40:35Z",
-      "content": "A quick fantasy basketball breakdown on all 30 teams after Week 9 of the 2026-27 NBA season.\r\nRaptors: Kawhi Leonard went back to the Raptors 905 on Sunday, his second G League assignment this week. \u2026 [+8336 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u7279\u7528\u5316\u5b78\u5927\u5ee0\u5947\u9226\u79d1\u6280\u651c\u624b\u5408\u4f5c\u91d1\u5eab\u3000\u63a8\u52d5\u54e1\u5de5\u6301\u80a1\u4fe1\u8a17\u3001\u5171\u4eab\u4f01\u696d\u6210\u9577\u6210\u679c",
-      "description": "\u5408\u5eab\u9280\u518d\u62d3\u591a\u5143\u4fe1\u8a17\u7248\u5716\uff01\u5408\u5eab\u928015\u65e5\u5ba3\u5e03\uff0c\u651c\u624b\u7279\u7528\u5316\u5b78\u6dfb\u52a0\u5291\u5927\u5ee0\u5947\u9226\u79d1\u6280\uff083430\uff09\u63a8\u52d5\u54e1\u5de5\u6301\u80a1\u4fe1\u8a17\uff0c\u64d4\u4efb\u5176\u53d7\u8a17\u9280\u884c\u3002\u5408\u5eab\u9280\u8868\u793a\uff0c\u5947\u9226\u79d1\u6280\u900f\u904e\u4f01\u696d\u63d0\u64a5\u8207\u54e1\u5de5\u81ea\u9858\u63d0\u5b58\u76f8\u7d50\u5408\u7684\u65b9\u5f0f\uff0c\u5c07\u54e1\u5de5\u798f\u5229\u5ef6\u4f38\u81f3\u9577\u671f\u8cc7\u7522\u898f\u5283\uff0c\u8b93\u54e1\u5de5\u6709\u6a5f\u6703\u5171\u4eab\u4f01\u696d\u6210\u9577\u6210\u679c\uff0c\u540c\u6642\u5f37\u5316\u4eba\u624d\u7559\u4efb\u53ca\u54e1\u5de5\u7167\u9867\uff0c\u843d\u5be6ESG\u6c38\u7e8c\u7d93\u71df\u7406\u5ff5\u3002",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d02bafe2-c8b5-49d0-84d7-b0aec95b28e5",
-      "urlToImage": null,
-      "publishedAt": "2026-12-15T17:39:42Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Ben Werschkul",
-      "title": "Trump bets on dinner diplomacy with Xi as their trade truce nears its end",
-      "description": "President Trump and Chinese President Xi Jinping are set to sit down Tuesday evening for a dinner high on pageantry while sidestepping growing tensions between the world's two largest economies.A trade truce between the US and China is set to expire on Jan. 1\u2026",
-      "url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/6b823ab2793449e2c766dd95deff116bc779aa6e6d494b77f050c906160e95c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcb2e5ac6-95b7-420b-8f8f-f316f084646d",
-      "publishedAt": "2026-12-15T16:11:44Z",
-      "content": "President Trump and Chinese President Xi Jinping are set to sit down Tuesday evening for a dinner high on pageantry while sidestepping growing tensions between the world's two largest economies.\r\nA t\u2026 [+4784 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "BBC",
-      "title": "What is sustainability in football and how can I work in it?",
-      "description": "Find out more about football sustainability specialist Thom and how you, or someone you know, can follow in his footsteps.",
-      "url": "https://www.bbc.com/sport/football/articles/ck1wrvdwpz3po",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/26d56c13a9c5e08c183e808cef965bc16ed16c1e242cbd54f47e3436c73f8d79/lightyear_networkapi/resizefill_w976_h549%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbaee70b430a4063ca645b9c77e0205d3.jpg_up.jpg",
-      "publishedAt": "2026-12-15T15:48:49Z",
-      "content": "From keeping footie pitches in pristine condition to packaging up the half-time snacks, training ground renovations to travel on match-day, there are many elements to the smooth running of a football\u2026 [+809 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Dan Devine",
-      "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
-      "description": "Let\u2019s dig into some of the names most likely to crop up in trade chatter, starting with perhaps the biggest prize on the market.",
-      "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d801c226fafa5cdcdef7ee7d56296c865a4cb2f900d2ffffd77b7f829f93f929/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-12146-nba-players-to-watch-during-trade-season_3937.jpg",
-      "publishedAt": "2026-12-15T15:33:22Z",
-      "content": "The 2026-27 NBA trade deadline is still nearly two months away, but today Tuesday, Dec. 15 marks the unofficial start to the league's annual deal-making festivities. The lion's share of the players w\u2026 [+23579 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Jennifer Schonberger",
-      "title": "Hotter-than-expected inflation keeps January rate hike in play",
-      "description": "US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv\u2026",
-      "url": "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/bea19af72c9d4950463ffaf0446af3f59dfdac81e1a29fea6070e0b9240c6ff8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F11acef9c-20b3-4109-a822-2ae560c9d0ee",
-      "publishedAt": "2026-12-15T15:29:42Z",
-      "content": "US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting\u2026 [+3203 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "BBC News"
-      },
-      "author": "Dale Johnson",
-      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-      "description": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-      "url": "https://www.bbc.com/sport/football/articles/cjr4gy66nn0eo",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/b9950857b7ad57a87085e8027d6839986ad961ad25eeec739480ee1b53f45692/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F203af4ad2dd71698e9724619bc90d1bd.jpg_up.jpg",
-      "publishedAt": "2026-12-15T15:09:07Z",
-      "content": "It is the story with seemingly no definitive end point. When will we finally find out what is going to happen to Manchester City?\r\nFive days of intense legal wrangling began at the International Disp\u2026 [+10233 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Noah Haggerty",
-      "title": "L.A. fire survivors face lingering concerns as some 'forever chemicals' exceed EPA health levels",
-      "description": "Researchers reported elevated levels for some PFAS compounds inside homes that survived the Eaton and Palisades fires but found typical levels in soil.",
-      "url": "https://www.yahoo.com/news/science/articles/l-fire-survivors-face-lingering-110000922.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/bd2d34d5e95562a97664d94b4b92b27627527c49d1de336b696a55de81a19458/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_times_articles_853%2Febc710c943476758eb034b5770966ca4.jpg",
-      "publishedAt": "2026-12-15T14:18:46Z",
-      "content": "The levels of PFAS \"forever chemicals\" in the soil of Altadena and Pacific Palisades remained at typical levels following the 2025 L.A. fires, although two specific compounds were found to exceed str\u2026 [+5258 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "EL Puckett",
-      "title": "Today in Motorsport History, December 15: Formula E Killed the Car Swap, and BMW Won Its First Race as a Factory Team",
-      "description": "Alexander Sims' BMW i Andretti Motorsport iFE.18 at the 2019 Berlin E-Prix. His teammate, Ant\u00f3nio F\u00e9lix da Costa, won the Formula E Gen2 debut in the same package at Ad Diriyah on Dec. 15, 2018. Photo: Dietmar Rabich via Wikimedia Commons, CC BY-SA 4.0 On Dec\u2026",
-      "url": "https://sports.yahoo.com/f1/articles/today-motorsport-history-december-15-135540170.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/f51b3d84c4e68e1045e92a290ae0f31d891fe80cff9b807847a7293451ec40c8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbackfire_racing_653%2F43dea465504993fb1152aded3dfad950.png",
-      "publishedAt": "2026-12-15T13:55:40Z",
-      "content": "On Dec. 15, 2018, Formula E stopped asking its drivers to jump out of one race car and into another halfway through a race. The Formula E Gen2 debut at the inaugural Ad Diriyah E-Prix in Saudi Arabia\u2026 [+6566 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Kendall Baker, Jeff Tracy, Neil Paine, Dylan Dittrich",
-      "title": "\u26bd\ufe0f Y! Sports AM: Beavers win the title",
-      "description": "Oregon State men\u2019s soccer finished off an epic run through the NCAA tournament to win its first national championship.",
-      "url": "https://sports.yahoo.com/college-sports/articles/y-sports-am-beavers-win-125324505.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/a6a7f24b54517599e9cd494ad85eb18a06eece66a87b99f56e64280fa2007606/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fyahoo_sports_am_newsletters_819%2F59f9a3193bd7b55bd5638a95b4bcef08.jpg",
-      "publishedAt": "2026-12-15T12:53:24Z",
-      "content": "Yahoo Sports AM is our daily newsletter that keeps you up to date on all things sports. Sign up here to get it every weekday morning.\r\nWelcome back: Illinois is the No. 1 team in the men's AP poll fo\u2026 [+11880 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "ESPN\u2019s Dan Orlovsky rips Steelers\u2019 clock management blunder in loss to Jaguars",
-      "description": "Dan Orlovsky explains how Pittsburgh Steelers mishandled a crucial late-half situation.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_99c9c621-8418-4653-a2f2-ef17e589bb9f",
-      "urlToImage": null,
-      "publishedAt": "2026-12-15T12:25:16Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and / or access information on a device (in other words, us\u2026 [+1173 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": null,
-      "title": "\u6d77\u5927\u7372\u6d77\u6d0b\u4fdd\u80b2\u6c38\u7e8c\u884c\u52d5\u5927\u8cde\u8868\u63da",
-      "description": "\u570b\u7acb\u81fa\u7063\u6d77\u6d0b\u5927\u5b78\u767c\u63ee\u6d77\u6d0b\u5c08\u696d\uff0c\u63a8\u52d5\u6d77\u6d0b\u751f\u614b\u5fa9\u80b2\u53ca\u74b0\u5883\u6559\u80b2\uff0c\u8207\u5bcc\u90a6\u4eba\u58fd\u81ea2026\u5e74\u8d77\u5171\u540c\u63a8\u52d5\u300c\u6d77\u6d0b\u4fdd\u80b2ESG\u7522\u5b78\u5408\u4f5c\u8a08\u756b\u300d\u6a6b\u8de8\u57fa\u9686\u8207\u6771\u5317\u89d2\u7684\u6d77\u6d0b\u4fdd\u80b2\u884c\u52d5\uff0c\u865f\u53ec\u7d04240\u4eba\u6b21\u4f01\u696d\u5fd7\u5de5\u53c3\u8207\uff0c\u7d2f\u7a4d\u6295\u5165\u7d041,900\u5c0f\u6642\u670d\u52d9\u6642\u6578\uff0c\u5b8c\u6210\u539f\u751f\u7a2e\u9b5a\u82d7\u4e00\u842c\u5c3e\u653e\u6d41\uff0c\u4e26\u9032\u884c\u73ca\u745a\u82d7\u5ac1\u63a5\u990a\u6b96\u3001\u6d77\u85fb\u5fa9\u80b2\u593e\u7db2\u7b49\u5be6\u4f5c\uff0c\u540c\u6642\uff0c\u7d50\u5408\u6d77\u6d0b\u751f\u614b\u6559\u80b2\u8207\u6f01\u6751\u6587\u5316\u63a8\u5ee3\uff0c\u8b93\u6d77\u6d0b\u4fdd\u80b2\u5f9e\u5c08\u696d\u7814\u7a76\u5ef6\u4f38\u81f3\u516c\u6c11\u53c3\u8207\u53ca\u5730\u65b9\u6587\u5316\u4fdd\u5b58\u3002\u8a08\u756b\u6210\u679c\u7372\u884c\u653f\u9662\u6d77\u6d0b\u59d4\u54e1\u6703\u6d77\u6d0b\u4fdd\u80b2\u7f72\u300cTeamOcean\u2502\u6d77\u6d0b\u4fdd\u80b2\u6c38\u7e8c\u884c\u52d5\u5927\u8cde\u300d\u8868\u63da\u3002\u6d77\u5927\u526f\u6821\u9577\u5189\u7e41\u83ef\u8868\u793a\uff0c\u6d77\u6d0b\u5fa9\u80b2\u4e26\u975e\u77ed\u671f\u5373\u53ef\u898b\u6548\u7684\u5de5\u4f5c\uff0c\u9700\u8981\u9577\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_11837a03-4457-41fd-90fd-aeb40f4435ed",
-      "urlToImage": null,
-      "publishedAt": "2026-12-15T12:14:20Z",
-      "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+1045 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Associated Press",
-      "title": "Giovanni van Bronckhorst quits as Feyenoord coach after long winless run",
-      "description": "ROTTERDAM, Netherlands (AP) \u2014 Giovanni van Bronckhorst has stepped down as Feyenoord coach \u201cin the best interests\u201d of the club after going 11 games without a win across all competitions.The 51-year-old Van Bronckhorst, who took over last year for his second s\u2026",
-      "url": "https://sports.yahoo.com/soccer/articles/giovanni-van-bronckhorst-quits-feyenoord-120343454.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/cf171991c8361d4927204d1e954aee78e8fdb8393db281ef36d44d0c96ab15d9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F601681126c90c76eff297ccb8214fc4d.jpg",
-      "publishedAt": "2026-12-15T12:03:43Z",
-      "content": "ROTTERDAM, Netherlands (AP) Giovanni van Bronckhorst has stepped down as Feyenoord coach \"in the best interests\" of the club after going 11 games without a win across all competitions.\r\nThe 51-year-o\u2026 [+1900 chars]"
     }
   ]
 }
