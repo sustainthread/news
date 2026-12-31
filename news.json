@@ -1,7 +1,15 @@
 {
-  "lastUpdated": "2026-12-30T14:00:16.338111",
+  "lastUpdated": "2026-12-31T14:15:32.698669",
   "count": 9,
   "articles": [
+    {
+      "title": "Gemini 4兩款最新模型程式碼副本遭竊！Google強調未見用戶資料遭存取",
+      "source": "Yahoo Entertainment",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb8e9388-21e2-447e-b456-f19b70e5dfce",
+      "date": "30-12-2026",
+      "description": "Google在12月29日證實，旗下兩款最新的人工智慧模型Gemini 4 Hydrogen與Gemini 4 Carbon遭遇網路攻擊，駭客趁平安夜與聖誕節假期入侵獨立雲端測試環境，竊取兩款模型的程式碼副本。Google強調，目前沒有跡象顯示客戶、用戶或訓練資料遭到未經授權存取，執法機關已介入調查此案。",
+      "image": null
+    },
     {
       "title": "防堵AI破解加密機制　Google推Gemini防護措施",
       "source": "Yahoo Entertainment",
@@ -65,14 +73,6 @@
       "date": "17-12-2026",
       "description": "The Bruins hadn't lost a game since Nov. 26, 2025.",
       "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
-    },
-    {
-      "title": "Pakistan's T20 league challenges IPL supremacy with big-money signings",
-      "source": "Yahoo Entertainment",
-      "url": "https://sports.yahoo.com/cricket/articles/pakistans-t20-league-challenges-ipl-072153779.html",
-      "date": "16-12-2026",
-      "description": "Pakistan is taking its bitter rivalry with India into the lucrative world of T20 cricket, luring stars such as Australia's Mitchell Marsh, but the spending spree is raising questions over financial sustainability.- Spending spree -\nDoubts are already being ex…",
-      "image": "https://s.yimg.com/lo/mysterio/api/c92485749322afe06cdc5c48414fa06da5a72962238858d95bda5b2971cf723c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F0153292809a38163cee6a74e1b80da20.jpg_up.jpg"
     }
   ]
 }
